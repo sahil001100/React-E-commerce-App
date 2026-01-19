@@ -10,19 +10,22 @@ We welcome contributions from everyone! To ensure a smooth collaboration process
 
 1.**Fork the Repository**
 
-    Start by creating a personal copy of the repository by forking it. This allows you to freely make changes without affecting the original   project.
+Start by creating a personal copy of the repository by forking it. This allows you to freely make changes without affecting the original   project.
 
-2. **Clone Your Fork**
+
+2.**Clone Your Fork**
 
 Clone your forked repository to your local machine:
+```bash
+ git clone https://github.com/sahil001100/React-E-commerce-App
+```
 
-git clone https://github.com/sahil001100/React-E-commerce-App
-2. **Create a New Branch**
+
+3.**Create a New Branch**
 
 Before making any changes, create a new branch for your feature or bug fix. Use a descriptive name for your branch to help others understand your work:
 
-```
-bash
+```bash
  git checkout -b feature/your-feature-name
 ```
 4. **Implement the Steps**
